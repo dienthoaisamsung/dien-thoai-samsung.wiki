@@ -1,0 +1,1 @@
+Bất chấp mọi thời tiết cùng [Samsung Galaxy S7](http://dienthoaisamsung.com.vn/san-pham/dien-thoai-samsung-galaxy-s/samsung-galaxy-s7.html)
